@@ -1,0 +1,22 @@
+{
+  "case": "pilot_excel_web",
+  "description": "샘플 녹화 이벤트에서 추출되어야 하는 업무 단계 정답셋",
+  "steps": [
+    "Click left",
+    "Clipboard action copy",
+    "Press key ***",
+    "Click left",
+    "Press key Enter",
+    "Click left",
+    "Clipboard action paste",
+    "Click left",
+    "Press key Ctrl+S"
+  ],
+  "verification": {
+    "input_path": "C:/data/input.xlsx",
+    "output_path": "C:/data/output.xlsx",
+    "expected_output_file": "output.xlsx",
+    "masked_credentials": true,
+    "exception_handling": "실패 시 재시도 후 알림"
+  }
+}

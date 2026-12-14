@@ -1,0 +1,11 @@
+# 파이프라인 실행 산출물 / 데모 영상 (로컬 확인용, 버전관리 제외)
+out/
+demo/
+demo_out/
+demo_pilot/
+cases/pilot_excel_web/out/
+
+# Python
+__pycache__/
+*.py[cod]
+.pytest_cache/

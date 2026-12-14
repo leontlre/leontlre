@@ -1,0 +1,5 @@
+{
+  "q_input_path": "C:/data/input.xlsx",
+  "q_output_path": "C:/data/output.xlsx",
+  "q_exception": "실패 시 재시도 후 알림"
+}
